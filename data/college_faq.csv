@@ -1,0 +1,27 @@
+
+id,category,question,answer
+1,Admissions,What is the minimum eligibility for undergraduate admission?,Students must have completed Class 12 or an equivalent qualification.
+2,Admissions,How can students apply for admission?,Students can apply through the college admission portal.
+3,Admissions,Is an entrance examination required?,Some programs require an entrance examination while others offer merit-based admission.
+4,Admissions,What documents are required for admission?,"Students need Class 10 and Class 12 marksheets, transfer certificate, identity proof and passport-size photographs."
+5,Courses,What undergraduate courses are offered?,"The college offers Computer Science Engineering, Electronics Engineering, Mechanical Engineering, Civil Engineering and Business Administration."
+6,Courses,Does the college offer postgraduate courses?,Yes. The college offers postgraduate programs in Computer Science Business Administration and Data Science.
+7,Fees,How can students pay their tuition fees?,"Students can pay tuition fees through online banking, debit card, credit card or the college fee portal."
+8,Fees,Are tuition fees refundable?,Fee refunds are governed by the college refund policy.
+9,Scholarships,Are scholarships available?,Yes. Merit-based and need-based scholarships are available to eligible students.
+10,Scholarships,How can students apply for scholarships?,Students must submit a scholarship application along with the required supporting documents.
+11,Hostel,Does the college provide hostel facilities?,Yes. Separate hostel accommodation is available for male and female students.
+12,Hostel,Are meals provided in the hostel?,Yes. Hostel residents have access to dining facilities.
+13,Hostel,Is Wi-Fi available in the hostel?,Yes. Wi-Fi connectivity is provided in hostel common areas.
+14,Placements,Does the college provide placement assistance?,Yes. The placement cell provides career guidance training and recruitment assistance.
+15,Placements,Are internship opportunities available?,Yes. Students receive internship guidance and opportunities through the placement cell.
+16,Placements,What placement training is provided?,"Students receive aptitude training, communication skills training, technical preparation and interview practice."
+17,Library,What are the library facilities?,"The library provides textbooks, reference books, journals, newspapers and digital learning resources."
+18,Library,Can students access digital learning resources?,Yes. Students can access available digital learning resources through the library.
+19,Examinations,How are semester examinations conducted?,Semester examinations are conducted according to the academic calendar.
+20,Examinations,Where can students check examination results?,Students can check examination results through the student portal.
+21,Attendance,Is attendance mandatory?,Yes. Students must satisfy the attendance requirements specified in the academic regulations.
+22,Transport,Does the college provide transportation?,Yes. College bus transportation is available on selected routes.
+23,Sports,What sports facilities are available?,"The college provides facilities for cricket, football, basketball, volleyball and indoor games."
+24,Contact,How can students contact the administration?,Students can contact the administration through the official college helpdesk.
+25,Campus,Does the college have internet facilities?,Yes. Internet connectivity is available in academic buildings and designated campus areas.
