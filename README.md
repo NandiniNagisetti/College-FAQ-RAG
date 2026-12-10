@@ -73,7 +73,7 @@ College_FAQ_RAG/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/NandiniNagisetti/College-FAQ-RAG.git
 cd College_FAQ_RAG
 ```
 
